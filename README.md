@@ -1,5 +1,8 @@
 # IoT-Shield-Arch | Kurumsal IoT Güvenlik Referans Mimarisi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![IoT Güvenlik Banner'ı](assets/banner.png)
 
 ## 🛡️ Yönetici Özeti
